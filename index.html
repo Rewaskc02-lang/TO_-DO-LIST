@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>My To-Do List</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+
+<div class="app">
+
+    <header class="header">
+        <div class="icon">✓</div>
+
+        <h1 id="main">My To-Do List</h1>
+
+        <p>Stay organized. Get things done.</p>
+    </header>
+
+
+    <div class="controls">
+
+        <button id="clear-tasks" class="danger-btn">
+            🗑 Clear All
+        </button>
+
+        <button id="togglebtn" class="dark-btn">
+            🌙 Dark Mode
+        </button>
+
+    </div>
+
+
+    <main id="todo-container">
+
+        <div class="input-area">
+
+            <input
+                type="text"
+                id="new-task"
+                placeholder="What needs to be done?"
+                autocomplete="off"
+            >
+
+            <button id="add-task">
+                + Add
+            </button>
+
+        </div>
+
+
+        <div class="list-header">
+
+            <h2>My Tasks</h2>
+
+            <span id="task-count">
+                0 Tasks
+            </span>
+
+        </div>
+
+
+        <ul id="task-list"></ul>
+
+
+        <div id="empty-message">
+
+            <div class="empty-icon">
+                📝
+            </div>
+
+            <h3>No tasks yet</h3>
+
+            <p>Add your first task above!</p>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+        <p>Made with using HTML, CSS & JavaScript</p>
+    </footer>
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
